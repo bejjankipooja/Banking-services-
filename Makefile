@@ -1,6 +1,6 @@
 CC = gcc
-CFLAGS = -std=c11 -Wall -Wextra -Wpedantic -Wshadow -Iinclude
-SRC = $(wildcard src/*.c)
+CFLAGS = -std=c11 -Wall -Wextra -Wpedantic -Wshadow -I.
+SRC = $(wildcard *.c)
 TARGET = bank
 
 all: $(TARGET)
